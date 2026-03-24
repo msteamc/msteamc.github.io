@@ -1,0 +1,32 @@
+# Navigation Links
+#   To link a homepage section, use a hash `#` followed by the section ID.
+#   The weight parameter defines the order that the links appear.
+
+main:
+  - name: 闲情逸致
+    url: /#hobby
+    weight: 10
+  - name: 格物致知
+    url: /#disquisition
+    weight: 20
+  - name: 数韵天成
+    url: /#math
+    weight: 30
+  - name: 读万卷书
+    url: /#read
+    weight: 40
+  - name: 行万里路
+    url: /#move
+    weight: 50
+  - name: 器利事成
+    url: /#tool
+    weight: 60
+  - name: 归萃
+    url: /docs
+    weight: 70
+  - name: 话题
+    url: /tags
+    weight: 80
+  - name: 鸿雁飞书
+    url: /#contact
+    weight: 90

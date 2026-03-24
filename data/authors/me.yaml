@@ -1,0 +1,25 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: 始于四十
+  given:
+  family:
+postnominals: []
+status:
+  icon:  # Emoji shown on avatar badge: 💻 developer, 🎨 designer, 🚀 startup, 🔬 researcher, 🎓 student
+role:
+email: shiyu40th@gmail.com
+bio: |
+  行至四十，方知前半生所有的经历和探索，不过是人生的调研与彩排，只为此刻看清本心，不惑于外物，不扰于纷争。子曰：四十不惑。荣格亦言：真正的生命，始于四十。深有此感，遂建此站，名「始于四十」，收纳过往回忆，承载余生热爱。
+
+links:
+  - icon: custom/youtube-color
+    url: https://github.com/alexjohnson
+    label: Youtube
+  - icon: custom/bilibili-color
+    url: https://www.bilibili.com
+    label: B站
+  - icon: custom/wechat-color
+    url: https://x.com/alexjohnson
+    label: 微信

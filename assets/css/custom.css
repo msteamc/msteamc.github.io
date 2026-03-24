@@ -1,0 +1,35 @@
+/* ========== 读书笔记 - wereadnote（高级蒂芙尼配色版） ========== */
+.wereadnote {
+  /* 基础排版 */
+  line-height: 1.75;
+  font-size: 15px;
+  font-family: "PingFang SC", "Source Han Serif CN", "KaiTi", serif;
+  font-weight: 400;
+
+  /* 蒂芙尼核心配色：浅蒂芙尼蓝基底，与正文区分 */
+  background-color: rgba(242, 250, 248, 0.92); /* 浅蒂芙尼蓝，高级不艳 */
+  color: #23524b; /* 更深的蒂芙尼墨绿，批注层级清晰 */
+  border: 1px solid rgba(216, 236, 230, 0.9);
+  border-left: 9px solid #81c1b3; /* 经典蒂芙尼蓝侧边线，高级辨识度 */
+
+  /* 高级质感细节 */
+  border-radius: 30px;
+  padding: 24px 28px;
+  margin: 18px 0;
+  box-shadow: 0 3px 8px rgba(180, 220, 212, 0.04);
+
+  /* 双模式适配+高级渲染 */
+  color-scheme: light dark;
+  mix-blend-mode: normal;
+  transition: all 0.3s ease;
+}
+
+
+/* hover交互增强（提升高级感） */
+.weread:hover, .wereadnote:hover {
+  box-shadow: 0 5px 12px rgba(180, 220, 212, 0.1);
+  transform: translateY(-2px);
+}
+.dark .weread:hover, .dark .wereadnote:hover {
+  box-shadow: 0 5px 12px rgba(60, 90, 84, 0.18);
+}
