@@ -5,13 +5,15 @@
 {{/* ==========================================================================
      LOCAL OVERRIDE — 此文件覆盖 HugoBlox 模块的 portfolio/block.html
      来源模块版本: github.com/HugoBlox/kit/modules/blox v0.0.0-20260124040029-77f7678f08ac
-     本地改动（共 2 处，均在 "Card Header / Image" 区块）:
+     本地改动（共 3 处，均在 "Card Header / Image" 区块）:
        1. $image.Fill "600x400 webp"  ->  $image.Fit "600x400 webp"
           目的: 由强制裁剪改为等比缩放，featured 图片完整显示不被裁切
        2. object-cover  ->  object-contain
           目的: 配合 Fit，容器 h-48 保持固定高度以统一卡片高度，图片完整显示
+       3. 移除 Gradient Overlay (absolute inset-0 bg-gradient-to-t from-gray-900/90 ...)
+          目的: 该遮罩压暗图片下半部, 导致含文字的封面图文字看不清
      注意: 图片容器 h-48 与 hover:scale-110 保持不变，卡片高度一致性不受影响
-     升级 HugoBlox 后: 请用新版 block.html 与本地文件 diff，仅同步上述 2 处改动即可
+     升级 HugoBlox 后: 请用新版 block.html 与本地文件 diff，仅同步上述 3 处改动即可
      ========================================================================== */}}
 
 {{/* Initialise */}}
@@ -319,8 +321,7 @@
           </div>
           {{ end }}
           
-          {{/* Gradient Overlay */}}
-          <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent"></div>
+          {{/* Gradient Overlay — 本地移除: 会压暗图片下半部文字, 封面为含文字信息图需完整显示 */}}
         </div>
 
         {{/* Card Content - use flex-col to push links to bottom */}}
