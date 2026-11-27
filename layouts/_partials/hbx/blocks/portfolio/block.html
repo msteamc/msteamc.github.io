@@ -5,15 +5,18 @@
 {{/* ==========================================================================
      LOCAL OVERRIDE — 此文件覆盖 HugoBlox 模块的 portfolio/block.html
      来源模块版本: github.com/HugoBlox/kit/modules/blox v0.0.0-20260124040029-77f7678f08ac
-     本地改动（共 3 处，均在 "Card Header / Image" 区块）:
+     本地改动（共 4 处，均在 "Card Header / Image" 区块）:
        1. $image.Fill "600x400 webp"  ->  $image.Fit "600x400 webp"
           目的: 由强制裁剪改为等比缩放，featured 图片完整显示不被裁切
        2. object-cover  ->  object-contain
-          目的: 配合 Fit，容器 h-48 保持固定高度以统一卡片高度，图片完整显示
-       3. 移除 Gradient Overlay (absolute inset-0 bg-gradient-to-t from-gray-900/90 ...)
+          目的: 配合 Fit，图片完整显示
+       3. 容器 h-48（固定 192px） ->  aspect-video（16:9 比例）
+          目的: 全站 61 张封面均为 16:9，容器改同比例后 object-contain 无左右留白；
+                同列卡片宽度一致故高度仍统一（宽约 389px 时高约 219px）
+       4. 移除 Gradient Overlay (absolute inset-0 bg-gradient-to-t from-gray-900/90 ...)
           目的: 该遮罩压暗图片下半部, 导致含文字的封面图文字看不清
-     注意: 图片容器 h-48 与 hover:scale-110 保持不变，卡片高度一致性不受影响
-     升级 HugoBlox 后: 请用新版 block.html 与本地文件 diff，仅同步上述 3 处改动即可
+     注意: hover:scale-110 保持不变
+     升级 HugoBlox 后: 请用新版 block.html 与本地文件 diff，仅同步上述 4 处改动即可
      ========================================================================== */}}
 
 {{/* Initialise */}}
@@ -288,7 +291,7 @@
         class="group relative flex flex-col bg-white dark:bg-white/[0.03] backdrop-blur-xl rounded-2xl border border-gray-200 dark:border-white/[0.08] overflow-hidden hover:border-primary-500/50 hover:bg-gray-50 dark:hover:bg-white/[0.06] transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 card-hover-lift"
       >
         {{/* Card Header / Image */}}
-        <div class="relative h-48 overflow-hidden">
+        <div class="relative aspect-video overflow-hidden">
           {{ $image := $item.Resources.GetMatch "{featured,cover,thumbnail}*" }}
           {{ if $image }}
             {{ if strings.Contains $image.MediaType.SubType "svg" }}
