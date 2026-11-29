@@ -5,9 +5,9 @@
 ############################
 
 imports:
-  - path: github.com/HugoBlox/kit/modules/integrations/netlify
-  - path: github.com/HugoBlox/kit/modules/blox
-  - path: github.com/HugoBlox/kit/modules/slides
+  - path: github.com/msteamc/kit/modules/integrations/netlify
+  - path: github.com/msteamc/kit/modules/blox
+  - path: github.com/msteamc/kit/modules/slides
 
 # Install any Hugo Blox within the `hugo-blox/blox/` folder
 mounts:
