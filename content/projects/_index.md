@@ -17,7 +17,7 @@ sections:
         folders:
           - projects
     design:
-      view: article-grid
+      view: compact ## card , article-grid, citation, date-title-summary, slides-gallery, compact(缩略图左-标题摘要右)
       fill_image: true
       columns: 3
       show_date: true
