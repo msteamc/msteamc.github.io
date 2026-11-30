@@ -19,7 +19,7 @@ links:
     url: https://www.bilibili.com
     label: B站
   - icon: custom/wechat-color
-    url: #
+    url: "#"
     label: 公众号
 ---
 
