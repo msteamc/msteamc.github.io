@@ -17,8 +17,7 @@ sections:
         folders:
           - projects
     design:
-      view: showcase
-      flip_alt_rows: true
+      view: article-grid
       fill_image: true
       columns: 3
       show_date: true
