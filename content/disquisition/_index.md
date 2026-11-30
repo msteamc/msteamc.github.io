@@ -16,6 +16,18 @@ sections:
       filters:
         folders:
           - disquisition
+      buttons:
+        - name: All
+          tag: '*'
+        - name: 物理科普
+          tag: 物理科普
+        - name: 计算机
+          tag: 计算机
+        - name: 电子通信
+          tag: 电子通信
+        - name: 硬件电路
+          tag: 硬件电路
+      default_button_index: 0
       archive:
         enable: false
         text: "对科技多一份好奇"

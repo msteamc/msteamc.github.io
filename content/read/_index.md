@@ -19,23 +19,23 @@ sections:
         - name: All
           tag: '*'
         - name: 文学
-          tag: literature
+          tag: 文学
         - name: 历史
-          tag: history
+          tag: 历史
         - name: 哲学
-          tag: philosophy
+          tag: 哲学
         - name: 心理学
-          tag: pschology
+          tag: 心理学
         - name: 社会
-          tag: society
+          tag: 社会
         - name: 人物传记
-          tag: biography
+          tag: 人物传记
         - name: 财富
-          tag: wealth
+          tag: 财富
         - name: 健康
-          tag: health
+          tag: 健康
         - name: 运动
-          tag: sport
+          tag: 运动
     design:
       view: compact #article-grid
       fill_image: true

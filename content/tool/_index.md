@@ -17,6 +17,20 @@ sections:
       filters:
         folders:
           - tool
+      buttons:
+        - name: All
+          tag: '*'
+        - name: Emacs
+          tag: Emacs
+        - name: MacOS
+          tag: MacOS
+        - name: 刻刀
+          tag: 刻刀
+        - name: 摄影装备
+          tag: 摄影装备
+        - name: 徒步装备
+          tag: 徒步装备
+      default_button_index: 0
     design:
       view: compact
       columns: 3

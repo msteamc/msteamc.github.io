@@ -20,13 +20,13 @@ sections:
         - name: All
           tag: '*'
         - name: 慢跑
-          tag: run
+          tag: 慢跑
         - name: 科学运动
-          tag: sport
+          tag: 科学运动
         - name: 健康饮食
-          tag: nutrition
+          tag: 健康饮食
         - name: 马拉松
-          tag: marathon
+          tag: 马拉松
       default_button_index: 0
       # Archive link auto-shown if more projects exist than 'count' above
       archive:
