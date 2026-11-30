@@ -15,11 +15,11 @@ bio: |
 
 links:
   - icon: custom/youtube-color
-    url: https://github.com/alexjohnson
+    url: "#"
     label: Youtube
   - icon: custom/bilibili-color
     url: https://www.bilibili.com
     label: B站
   - icon: custom/wechat-color
-    url: https://x.com/alexjohnson
+    url: "#"
     label: 微信
