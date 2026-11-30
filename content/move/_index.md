@@ -7,7 +7,7 @@ design:
   # Section spacing
   spacing: '5rem'
 sections:
-  - block: portfolio
+  - block: collection
     id: move
     content:
       title: "行万里路"
@@ -34,6 +34,7 @@ sections:
          text: "燃烧更多卡路里"  # Customize text
          link: "/move/"  # Custom URL
     design:
+      view: compact
       columns: 3
       spacing:
         padding: ["4rem", "0", "4rem", "0"]

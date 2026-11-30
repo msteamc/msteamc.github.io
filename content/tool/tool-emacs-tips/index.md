@@ -1,8 +1,8 @@
 ---
 title: "Emacs技巧无限进步"
 summary: "本文记录我使用Emacs效率提升的“啊哈”时刻。"
-lastmod: 2026-03-17T11:31:56+08:00
-tags: ["tool", "emacs"]
+lastmod: 2026-04-02T19:40:30+08:00
+tags: ["工具", "emacs"]
 draft: true
 image:
   filename: "featured.png"
@@ -10,6 +10,7 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
+  style: "glass"
 links:
   - icon: custom/youtube-color
     url: https://youtube.com
@@ -107,4 +108,24 @@ before packages are loaded."
   )
 ```
 
-dotspacemacs/user-config
+
+### <span class="section-num">4.1</span> 在Emacs中插入链接 {#在emacs中插入链接}
+
+1.  使用 `org-insert-link` 命令插入可以插入 `org-store-link` 中保存的链接地址。
+2.  使用 `org-cite-insert` 命令插入bibtex，但是这个需要在文件中提前设置好bib文件。
+3.  使用 `org-ref-insert-ref-link` 命令插入当前文件中设置的标签。
+4.  使用 `helm-org-in-buffer-headings` 命令列举当前orgbuffer的headline，方便插入到当前为止。
+
+
+### <span class="section-num">4.2</span> 在Emacs中添加对dot语言的支持 {#在emacs中添加对dot语言的支持}
+
+```emacs-lisp
+;; 添加对dot的支持 brew install graphviz
+(add-to-list 'org-babel-load-languages '(dot . t))
+```
+
+另外需要安装 graphviz
+
+```shell
+brew install graphviz
+```

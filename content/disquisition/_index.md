@@ -15,7 +15,7 @@ sections:
       count: 9999
       filters:
         folders:
-          - science
+          - disquisition
       buttons:
         - name: All
           tag: '*'

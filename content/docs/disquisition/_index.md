@@ -1,5 +1,5 @@
 ---
-title: 🔬 好奇科技
+title: 🔬 格物致知
 weight: 20
 sidebar:
   open: true

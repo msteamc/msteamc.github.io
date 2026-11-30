@@ -8,7 +8,7 @@ design:
 
 # Page sections
 sections:
-  - block: portfolio
+  - block: collection
     content:
       title: 读万卷书
       text: "一半烟火日常，一半读书心语，记录生活的诗意与真实"
@@ -37,7 +37,7 @@ sections:
         - name: 运动
           tag: sport
     design:
-      view: article-grid
+      view: compact #article-grid
       fill_image: true
       columns: 3
       show_date: true

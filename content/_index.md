@@ -99,7 +99,7 @@ sections:
       count: 6
       filters:
         folders:
-          - science
+          - disquisition
       buttons:
         - name: All
           tag: '*'
@@ -212,6 +212,8 @@ sections:
           tag: health
         - name: 运动
           tag: sport
+        - name: 科学史
+          tag: 科学史
       order: desc
       archive:
         enable: true  # Set to false to explicitly hide
@@ -219,7 +221,6 @@ sections:
         link: "/read/"  # Custom URL
 
     design:
-      view: masonry #card,showcase,list,article-grid,masonry
       columns: 3
       spacing:
         padding: ["4rem", "0", "4rem", "0"]

@@ -1,6 +1,6 @@
 ---
 title: "悦读家读书会"
-lastmod: 2026-03-20T21:57:57+08:00
+lastmod: 2026-04-02T19:11:22+08:00
 tags: ["read"]
 draft: false
 image:
@@ -9,6 +9,7 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
+  style: "glass"
 ---
 
 ## <span class="section-num">1</span> 引言 {#引言}
@@ -73,6 +74,13 @@ cover:
 
 3.  最后一分钟：互相夸赞一句话。只夸赞，不点评。
 
-<!--listend-->
+4.  写心得和书评。把我俩的读书心得汇总成为书评，记录下来。(Bastos, Anson and Venneti, Shreeya and Parayil, Anjaly and Choure, Ayush and Bansal, Chetan and Wang, Rujia, 2026)
 
-1.  写心得和书评。把我俩的读书心得汇总成为书评，记录下来。
+{{< figure src="/ox-hugo/flowchart.png" >}}
+
+
+## <span class="section-num">7</span> 参考文献 {#参考文献}
+
+## =====================
+
+Bastos, Anson and Venneti, Shreeya and Parayil, Anjaly and Choure, Ayush and Bansal, Chetan and Wang, Rujia (2026). _A Holistic Framework for Automated Configuration Recommendation for Cloud Service Monitoring_.

@@ -38,7 +38,10 @@ outputs:
 imaging:
   resampleFilter: lanczos
   quality: 90
-  anchor: smart
+  # anchor 是"无显式锚点裁剪"的兜底锚点。全站实测唯一受影响处 = 首页栏目
+  # 卡片的 600x400 裁剪(其余场合模板均显式写了锚点)。原来 smart=算法猜
+  # 主体, 换图就变不可控; Center=固定居中, 与栏目页 focal_point 默认一致。
+  anchor: Center
   hint: picture
 timeout: 600000
 taxonomies:

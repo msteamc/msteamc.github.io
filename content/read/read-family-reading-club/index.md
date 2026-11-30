@@ -1,8 +1,8 @@
 ---
 title: "悦读家读书会"
 summary: "以共读凝心聚力，以笃行向上生长。共读一本书，齐心一家人。"
-lastmod: 2026-03-21T08:59:54+08:00
-tags: ["read"]
+lastmod: 2026-04-02T19:26:33+08:00
+tags: ["读万卷书"]
 draft: true
 image:
   filename: "featured.png"
@@ -10,6 +10,7 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
+  style: "glass"
 links:
   - icon: custom/youtube-color
     url: https://youtube.com
@@ -84,4 +85,21 @@ links:
 
 3.  最后一分钟：互相夸赞一句话。只夸赞，不点评。
 
-4.  写心得和书评。把我俩的读书心得汇总成为书评，记录下来。
+4.  写心得和书评。把我俩的读书心得汇总成为书评，记录下来。(Bastos, Anson and Venneti, Shreeya and Parayil, Anjaly and Choure, Ayush and Bansal, Chetan and Wang, Rujia, 2026)
+
+{{< figure src="flowchart.png" >}}
+
+<style>.org-center { margin-left: auto; margin-right: auto; text-align: center; }</style>
+
+<div class="org-center">
+
+{{< figure src="flowchart.png" >}}
+
+</div>
+
+
+## <span class="section-num">7</span> 参考文献 {#参考文献}
+
+## =====================
+
+Bastos, Anson and Venneti, Shreeya and Parayil, Anjaly and Choure, Ayush and Bansal, Chetan and Wang, Rujia (2026). _A Holistic Framework for Automated Configuration Recommendation for Cloud Service Monitoring_.
