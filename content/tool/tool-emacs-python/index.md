@@ -10,16 +10,9 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---
 
 在Spacemacs中使用python，只需要在init.el中加入[python layer](https://www.spacemacs.org/layers/+lang/python/README.html)，然后稍加配置就可以愉快使用。具体添加过程可以参考python layer的文档。在此简单介绍自己的配置过程。

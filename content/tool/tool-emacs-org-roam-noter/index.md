@@ -10,16 +10,9 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---
 
 一直以来我都使用Emacs为中心搭建我的工作流。在Emacs中，重度依赖Org。使用Org，我管

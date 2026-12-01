@@ -10,16 +10,9 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---
 
 《你是你吃出来的》套装两册。最近集中主题阅读了健康类书籍，夏萌的《你是你吃出来的》和《低碳水》都在我的主题阅读清单中。我们这代人赶上了好多“好时候”。在压力下承担各种角色，到头来才发现只有身体是自己的，所以拥有一个健康的身体是我们可以拥有的属于自己的为数不多的财富。正所谓健康是1，其他都是0，只有把这个1放在那些0前面，这些

@@ -10,16 +10,9 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---
 
 大约2008年，我开始使用Emacs，到现在差不多18年了。我曾无数次被“找东西”这件事打断

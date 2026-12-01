@@ -11,14 +11,7 @@ image:
 cover:
   image: "featured.png"
   style: "glass"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---

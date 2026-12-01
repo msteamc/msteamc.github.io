@@ -10,16 +10,9 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---
 
 首先我是不相信这本书的书名的，在我的意识里很多慢性病是不可能根治的，只能被延迟恶化，或者降低对日常生活的影响。

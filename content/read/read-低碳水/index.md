@@ -10,16 +10,9 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
-links:
-  - icon: custom/youtube-color
-    url: https://youtube.com
-    label: Youtube
-  - icon: custom/bilibili-color
-    url: https://www.bilibili.com
-    label: B站
-  - icon: custom/wechat-color
-    url: "#"
-    label: 公众号
+media_youtube: "https://youtube.com"
+media_bilibili: "https://www.bilibili.com"
+media_wechat: "#"
 ---
 
 我大概率携带家族糖尿病基因，所以对自己的血糖格外关注。生怕血糖异常，但是怕并没有用。如何驱散这种恐惧，最近我主题阅读了一些健康类的书籍，跟血糖相关的书籍自然在主题阅读范围内。本书可以说是为我量身定制，在阅读的过程中有很多就有的观念被打破。按照书中的观点指导我的日常生活，不仅精力更加充沛，更重要的是我没有之前那么担心血糖问题了。
