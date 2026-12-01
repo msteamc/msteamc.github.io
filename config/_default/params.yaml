@@ -118,7 +118,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   copyright:
     # Copyright notice - supports {year}, {name}, {license} placeholders
-    notice: "© {year} {name}"
+    notice: "© {year} {name}；凡是过往，皆是序章；四十之前，都是彩排"
     license:
       type: custom                      # cc | custom
       allow_derivatives: false
