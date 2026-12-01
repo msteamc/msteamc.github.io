@@ -21,6 +21,9 @@ main:
   - name: 器利事成
     url: /#tool
     weight: 60
+  - name: 时光影集
+    url: /gallery
+    weight: 65
   - name: 归萃
     url: /docs
     weight: 70

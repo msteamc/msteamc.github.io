@@ -291,3 +291,7 @@ hugoblox:
     # Affiliate referral code for rewards program
     # Join affiliate program: https://hugoblox.com/affiliates
     affiliate_code: ""
+
+# 时光影集：图片统一走腾讯云 COS 默认域名 + 数据万象图片处理参数
+gallery:
+  cdn_base: "https://shiyu40-img-1309348408.cos.ap-shanghai.myqcloud.com/"
