@@ -49,6 +49,47 @@ static/pagefind/
 static/ltximg/
 
 # ============================================================================
+# Unused files (verified: removing them does not change Hugo output)
+# ============================================================================
+
+# Unused theme demo media — no references in content/config/theme
+assets/media/alipay.png
+assets/media/coffee.webp
+assets/media/cta1.webp
+assets/media/hobby2.png
+assets/media/icon-bak.png
+assets/media/math.png
+assets/media/math2.png
+assets/media/reading.jpg
+assets/media/sport.png
+assets/media/authors/sy40_*.png
+assets/media/icons/custom/bilibili.svg
+assets/media/icons/custom/wechat.svg
+assets/media/icons/custom/xiaohongshu.svg
+assets/media/icons/custom/.gitkeep
+
+# Duplicate Weread screenshots (identical copies; page uses the ones in the bundle root)
+content/tool/tool-emacs-weread/images/
+
+# LaTeX class file not linked from any page
+content/tool/tool-emacs-latex/org-article-cn.cls
+
+# Emacs PDF viewer state file (accidentally published from static/)
+static/uploads/.pdf-view-restore
+
+# Legacy npm lockfile — project declares pnpm in package.json and CI uses pnpm
+package-lock.json
+
+# Netlify build config — deployment host is github-pages (see hugoblox.yaml)
+netlify.toml
+
+# Codespaces / VS Code dev container only — Hugo build does not read it
+.devcontainer/
+
+# Emacs lock files
+.#*
+
+# ============================================================================
 # Operating System
 # ============================================================================
 
