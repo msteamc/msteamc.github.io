@@ -45,6 +45,9 @@ node_modules/
 pagefind/
 static/pagefind/
 
+# Emacs Org-mode LaTeX preview caches (generated locally, not site assets)
+static/ltximg/
+
 # ============================================================================
 # Operating System
 # ============================================================================
