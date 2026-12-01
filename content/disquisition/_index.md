@@ -1,5 +1,5 @@
 ---
-title: ''
+title: '格物致知'
 date: 2024-05-19
 type: landing
 
@@ -10,7 +10,7 @@ sections:
   - block: collection
     id: disquisition
     content:
-      title: "好奇科技"
+      title: "格物致知"
       text: "知其然知其所以然"
       count: 9999
       filters:

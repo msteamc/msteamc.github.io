@@ -1,5 +1,5 @@
 ---
-title: '笔耕不辍'
+title: '读万卷书'
 type: landing
 
 design:

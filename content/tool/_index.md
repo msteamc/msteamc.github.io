@@ -1,5 +1,5 @@
 ---
-title: 利器
+title: 器利事成
 date: 2026-02-25
 type: landing
 
@@ -12,7 +12,7 @@ sections:
   - block: collection
     id: tool
     content:
-      title: 利器
+      title: 器利事成
       text: "工欲善其事必先利其器，趁手工具技巧总结"
       filters:
         folders:

@@ -1,5 +1,5 @@
 ---
-title: ''
+title: '数韵天成'
 date: 2024-05-19
 type: landing
 
@@ -12,7 +12,7 @@ sections:
   - block: collection
     id: math
     content:
-      title: "数理寻踪"
+      title: "数韵天成"
       text: "推演中见宏大"
       count: 99999
       filters:
