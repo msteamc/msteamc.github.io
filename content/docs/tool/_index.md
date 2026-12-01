@@ -1,5 +1,5 @@
 ---
-title: 🛠️ 利器录
+title: 🛠️ 器利事成
 weight: 50
 sidebar:
   open: true

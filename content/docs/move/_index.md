@@ -1,5 +1,5 @@
 ---
-title: ️🏃🏻‍➡️️ 运动健康
+title: ️🏃🏻‍➡️️ 行万里路
 weight: 40
 sidebar:
   open: true

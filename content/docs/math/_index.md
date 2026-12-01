@@ -1,5 +1,5 @@
 ---
-title: 🧮 数理探秘
+title: 🧮 数韵天成
 weight: 30
 sidebar:
   open: true
