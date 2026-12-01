@@ -1,8 +1,7 @@
 ---
-title: "Magit：让Emacs行云流水的使用git"
-authors: ["张朝龙"]
+title: "Magit：Emacs的最佳git前端"
 summary: "在Emacs里使用magit完成git操作是一种享受。"
-lastmod: 2026-04-09T10:36:45+08:00
+lastmod: 2026-12-01T14:33:46+08:00
 tags: ["工具"]
 draft: true
 image:
@@ -11,6 +10,16 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
+links:
+  - icon: custom/youtube-color
+    url: https://youtube.com
+    label: Youtube
+  - icon: custom/bilibili-color
+    url: https://www.bilibili.com
+    label: B站
+  - icon: custom/wechat-color
+    url: "#"
+    label: 公众号
 ---
 
 ## <span class="section-num">1</span> 引言 {#引言}

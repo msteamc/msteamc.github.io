@@ -1,7 +1,7 @@
 ---
 title: "Emacs: python最佳IDE"
 summary: "介绍了我在Emacs中使用python编程的一些配置。"
-lastmod: 2026-04-12T10:39:22+08:00
+lastmod: 2026-12-01T14:34:43+08:00
 tags: ["工具"]
 draft: true
 image:
@@ -10,6 +10,16 @@ image:
   focal_point: "Center"
 cover:
   image: "featured.png"
+links:
+  - icon: custom/youtube-color
+    url: https://youtube.com
+    label: Youtube
+  - icon: custom/bilibili-color
+    url: https://www.bilibili.com
+    label: B站
+  - icon: custom/wechat-color
+    url: "#"
+    label: 公众号
 ---
 
 在Spacemacs中使用python，只需要在init.el中加入[python layer](https://www.spacemacs.org/layers/+lang/python/README.html)，然后稍加配置就可以愉快使用。具体添加过程可以参考python layer的文档。在此简单介绍自己的配置过程。
@@ -26,7 +36,7 @@ cover:
 ```
 
 
-## <span class="section-num">1</span> 使用lsp作为补全工具 {#使用lsp作为补全工具}
+## <span class="section-num">1</span> 使用lsp作为补全工具 {#6509F8BA-2608-4863-B196-89E8C710B345}
 
 首先安装lsp，我使用[pylsp](https://pypi.org/project/python-lsp-server/)，你也可以使用pyright（微软出的python lsp server）。
 
@@ -41,7 +51,7 @@ cover:
 `(python :variables python-backend 'lsp python-lsp-server 'pyright)`
 
 
-## <span class="section-num">2</span> 保存文件时自动格式化python代码 {#保存文件时自动格式化python代码}
+## <span class="section-num">2</span> 保存文件时自动格式化python代码 {#7EC5BEBD-FB35-43DA-81B4-0D5250A1E724}
 
 <div class="verse">
 
@@ -54,11 +64,10 @@ cover:
 同时记得安装 `yapf` ，命令是 `brew install yapf flake8` 。
 
 
-## <span class="section-num">3</span> 使用UV管理python项目 {#使用uv管理python项目}
+## <span class="section-num">3</span> 使用uv管理python项目 {#9F23D8B7-D713-4DEE-BB21-4DA64EA2D12A}
 
-UV可以管控 Python 项目从环境、依赖、运行到打包发布的全流程，速度比传统工具快
-10–100 倍，其目的是替代 pip + venv + pip-tools + poetry + pyenv + pipx + twine
-的全能工具。
+uv([github地址](https://github.com/astral-sh/uv)，[官方文档(英文)](https://docs.astral.sh/uv/)，[中文文档](https://hellowac.github.io/uv-zh-cn/))可以管控 Python 项目从环境、依赖、运行到打包发布的全流程，速度比传统工具快10–100 倍，其目的是替代 pip + venv +
+pip-tools + poetry + pyenv + pipx + twine的全能工具。
 
 安装UV
 `brew install uv`
@@ -96,7 +105,7 @@ UV可以管控 Python 项目从环境、依赖、运行到打包发布的全流�
 -   轻量：无冗余，CI/CD 构建时间大幅缩短
 
 
-## <span class="section-num">4</span> 在Emacs Org中使用python {#在emacs-org中使用python}
+## <span class="section-num">4</span> 在Emacs Org中使用python {#EFAA3958-74BD-4862-B8C8-A4FD7BCCB25A}
 
 可以把Org当做python notebook来使用，实现所谓的文学编程。文学编程（Literate
 Programming）由计算机科学家高德纳（Donald Knuth）于 1984 年正式提出，核心是将程序以自然语言论述与代码片段交织的形式书写，优先服务于人类理解而非编译器执行顺序。
