@@ -19,7 +19,35 @@ sections:
           所有捐助皆出自愿，不攀不比，不催不扰。于我而言，这不仅是物质的支撑，更是一份懂得与认可，是让我继续以笔墨传温暖、以书香润人心、以脚步量大地的底气。赠人玫瑰，手有余香。愿这份善意在「始于四十」历久相传。<br><br>
           </strong>
           可以使用支付宝，也可以用微信：
-          ![支付宝](wechat.png)
+
+          <style>
+          .support-qr { display:flex; flex-wrap:wrap; justify-content:center; gap:1.25rem; margin-top:1.75rem; }
+          .support-qr .qr-cell { flex:1 1 190px; max-width:230px; }
+          .support-qr .qr-cell p { margin:0 !important; display:flex; }
+          .support-qr figure { margin:0; width:100%; padding:18px 18px 14px; background:#fff; border:1px solid rgba(15,23,42,.08); border-radius:18px; box-shadow:0 12px 32px rgba(15,23,42,.12); }
+          .support-qr figure > div { padding:0 !important; }
+          .support-qr figure > div > div { width:100% !important; max-width:none !important; }
+          .support-qr figure img { display:block; width:100% !important; max-width:190px !important; height:auto !important; margin:0 auto; }
+          .support-qr figcaption { margin-top:.75rem; color:#0f172a; font-size:.875rem; font-weight:600; letter-spacing:.02em; text-align:center; }
+          .support-qr figcaption::before { content:""; display:inline-block; width:.5rem; height:.5rem; margin-right:.45rem; border-radius:9999px; vertical-align:.05em; background:#1677ff; }
+          .support-qr .qr-cell:nth-child(2) figcaption::before { background:#07c160; }
+          </style>
+
+          <div class="support-qr">
+
+          <div class="qr-cell">
+
+          ![支付宝](alipay.png "支付宝")
+
+          </div>
+
+          <div class="qr-cell">
+
+          ![微信支付](wechat.png "微信支付")
+
+          </div>
+
+          </div>
     design:
       card:
         # Card background color (CSS class)
