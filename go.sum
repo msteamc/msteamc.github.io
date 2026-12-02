@@ -18,6 +18,10 @@ github.com/msteamc/kit/modules/blox v0.11.1-0.20261202010501-ccab6ea07889 h1:EZm
 github.com/msteamc/kit/modules/blox v0.11.1-0.20261202010501-ccab6ea07889/go.mod h1:BBkviSqDQh7r01QGWeLVHl3oPAhpM/PV+cvKzypMujA=
 github.com/msteamc/kit/modules/blox v0.11.1-0.20261202012730-b7c6900c0990 h1:kGc4NjR8EBZVJvRTX2KLsAW4ufJqLuDv0SF2zOv77Pg=
 github.com/msteamc/kit/modules/blox v0.11.1-0.20261202012730-b7c6900c0990/go.mod h1:BBkviSqDQh7r01QGWeLVHl3oPAhpM/PV+cvKzypMujA=
+github.com/msteamc/kit/modules/blox v0.11.1-0.20261202021639-f03a945960f8 h1:P75sTn79m64Spc3cP2yVvBq5aXKG9bvvjNtqXgMPiLQ=
+github.com/msteamc/kit/modules/blox v0.11.1-0.20261202021639-f03a945960f8/go.mod h1:BBkviSqDQh7r01QGWeLVHl3oPAhpM/PV+cvKzypMujA=
+github.com/msteamc/kit/modules/blox v0.11.1-0.20261202021932-7722241631bf h1:G9aEQ3mUZgEEthgCCi7rUZgiq4qc5HMnse/G76+SnPg=
+github.com/msteamc/kit/modules/blox v0.11.1-0.20261202021932-7722241631bf/go.mod h1:BBkviSqDQh7r01QGWeLVHl3oPAhpM/PV+cvKzypMujA=
 github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261130081557-a739ef22d043 h1:MRfmsDqm1IawQda0AEWV3EHpXLWven8+uCbOVpqtUps=
 github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261130081557-a739ef22d043/go.mod h1:vg2Q77ERMFvIxAKwabdA5yxtrxd32hpBKxRynClW70A=
 github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261130094311-b68944cfb63d h1:afZ78y3RSB9zmQHMAC6cFORCq+v8HS35NrcjgDxO8YY=
@@ -36,6 +40,10 @@ github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202010501-ccab
 github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202010501-ccab6ea07889/go.mod h1:vg2Q77ERMFvIxAKwabdA5yxtrxd32hpBKxRynClW70A=
 github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202012730-b7c6900c0990 h1:YAFQajHXVq8Jw6B6prDO7Ft3EAFd3YeSvkYE7x0XSco=
 github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202012730-b7c6900c0990/go.mod h1:vg2Q77ERMFvIxAKwabdA5yxtrxd32hpBKxRynClW70A=
+github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202021639-f03a945960f8 h1:16q5a9xkqxyvoiA1M78gcIfTjXvWUZlCL95Xuhdadfs=
+github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202021639-f03a945960f8/go.mod h1:vg2Q77ERMFvIxAKwabdA5yxtrxd32hpBKxRynClW70A=
+github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202021932-7722241631bf h1:oeQg2qMMAEwkVuluA8dQdVV3jVTTmOavqO2naUA+MVU=
+github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202021932-7722241631bf/go.mod h1:vg2Q77ERMFvIxAKwabdA5yxtrxd32hpBKxRynClW70A=
 github.com/msteamc/kit/modules/slides v1.2.6-0.20261130081557-a739ef22d043 h1:3wxs+xPPVAyZB79kbUKDHsg0VMPhEhQ/M0GYc0RIE3c=
 github.com/msteamc/kit/modules/slides v1.2.6-0.20261130081557-a739ef22d043/go.mod h1:suB69xlB0Te/d20rDGmeoojm7bU8iQpAAa6HhJg629A=
 github.com/msteamc/kit/modules/slides v1.2.6-0.20261130094311-b68944cfb63d h1:C8GIWJL7wqZCEbSDjrJstddLbmmWUH/0fKBNtdPcW9U=
@@ -54,3 +62,7 @@ github.com/msteamc/kit/modules/slides v1.2.6-0.20261202010501-ccab6ea07889 h1:Xe
 github.com/msteamc/kit/modules/slides v1.2.6-0.20261202010501-ccab6ea07889/go.mod h1:suB69xlB0Te/d20rDGmeoojm7bU8iQpAAa6HhJg629A=
 github.com/msteamc/kit/modules/slides v1.2.6-0.20261202012730-b7c6900c0990 h1:uIWbq9GOLBtyiciXVqOf6jvfwe2IB96viOdQW+w3xKM=
 github.com/msteamc/kit/modules/slides v1.2.6-0.20261202012730-b7c6900c0990/go.mod h1:suB69xlB0Te/d20rDGmeoojm7bU8iQpAAa6HhJg629A=
+github.com/msteamc/kit/modules/slides v1.2.6-0.20261202021639-f03a945960f8 h1:evFtQ0IsTTqn7IGEM0BgpE4zG6rRCKt6IsDGuVGrO54=
+github.com/msteamc/kit/modules/slides v1.2.6-0.20261202021639-f03a945960f8/go.mod h1:suB69xlB0Te/d20rDGmeoojm7bU8iQpAAa6HhJg629A=
+github.com/msteamc/kit/modules/slides v1.2.6-0.20261202021932-7722241631bf h1:aZuJW/YEj6bCrkYGSIyTOtcm/ghaVOeGe4YznqDP7XY=
+github.com/msteamc/kit/modules/slides v1.2.6-0.20261202021932-7722241631bf/go.mod h1:suB69xlB0Te/d20rDGmeoojm7bU8iQpAAa6HhJg629A=

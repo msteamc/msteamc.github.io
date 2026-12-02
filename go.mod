@@ -4,8 +4,8 @@ go 1.19
 
 // 主题模块统一来自自有 fork 的 shiyu40-noattribution 分支，不依赖上游 HugoBlox/kit。
 require (
-	github.com/msteamc/kit/modules/blox v0.11.1-0.20261202012730-b7c6900c0990
-	github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202012730-b7c6900c0990
+	github.com/msteamc/kit/modules/blox v0.11.1-0.20261202021932-7722241631bf
+	github.com/msteamc/kit/modules/integrations/netlify v1.2.2-0.20261202021932-7722241631bf
 )
 
-require github.com/msteamc/kit/modules/slides v1.2.6-0.20261202012730-b7c6900c0990 // indirect
+require github.com/msteamc/kit/modules/slides v1.2.6-0.20261202021932-7722241631bf // indirect
