@@ -53,7 +53,7 @@ static/ltximg/
 # ============================================================================
 
 # Unused theme demo media — no references in content/config/theme
-assets/media/alipay.png
+# alipay.png 已被 support 页面引用，故不再忽略
 assets/media/coffee.webp
 assets/media/cta1.webp
 assets/media/hobby2.png
